@@ -1,0 +1,3 @@
+# ResizableTabView
+This class is created to simulate customtkinter tabs in Python, which can be created, modified, and deleted. It is possible to assign specific properties to a specific tab name, and to pass the tab template to a separate function. For more information, please refer to README.
+Everything inside is the class file itself and an example of the main.py file. First, you need to create a window, then call the class and pass in a function that describes the window's default behavior. You can also specify an optional argument to request the maximum number of tabs.
